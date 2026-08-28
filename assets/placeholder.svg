@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Neutral placeholder graphic">
+  <rect width="640" height="400" fill="#eeeef0" />
+  <rect x="40" y="40" width="560" height="320" fill="none" stroke="#b9bac2" stroke-width="1.5" />
+  <line x1="40" y1="40" x2="600" y2="360" stroke="#b9bac2" stroke-width="1.5" />
+  <line x1="600" y1="40" x2="40" y2="360" stroke="#b9bac2" stroke-width="1.5" />
+  <circle cx="320" cy="200" r="26" fill="#ffffff" stroke="#8c8d99" stroke-width="1.5" />
+</svg>
