@@ -1,0 +1,7 @@
+# Example redirects mapping for check-canonical-and-redirects.sh
+# Format: source_path,destination_path,type
+/old-about/,/about/,301
+/legacy-blog/,/blog/,301
+/duplicate-source/,/target-a/,301
+/duplicate-source/,/target-b/,301
+/broken-self-redirect/,/broken-self-redirect/,301
