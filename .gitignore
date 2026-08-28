@@ -1,0 +1,23 @@
+# Environment and secrets - never commit real credentials, keys, or tokens
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs and local output
+*.log
+/tmp/
+
+# Dependency directories (if any tooling is added later)
+node_modules/
+vendor/
