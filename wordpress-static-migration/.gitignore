@@ -1,0 +1,21 @@
+# Environment and secrets - never commit real project configuration.
+*.env
+.env
+.env.local
+
+# Local export and output directories generated when running the toolkit
+# against a real project.
+/output/
+/export/
+*.local.csv
+*.local.txt
+
+# OS and editor files.
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs.
+*.log
