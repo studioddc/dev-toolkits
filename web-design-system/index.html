@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudioDDC Web Design System</title>
+  <meta name="description" content="A minimal, accessible, performance-conscious Web Design System demonstrating Design Tokens, Typography, Layout, and Component Patterns." />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="#top">StudioDDC Design System</a>
+      <nav class="site-nav" aria-label="Section Navigation">
+        <a href="#foundations">Foundations</a>
+        <a href="#typography">Typography</a>
+        <a href="#components">Components</a>
+        <a href="#forms">Forms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" id="top">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Web Design System</span>
+          <h1>A Minimal, Accessible Foundation for Digital Products</h1>
+          <p>
+            This Design System documents the visual language and Frontend component patterns used across
+            StudioDDC projects: Design Tokens, Typography, Layout, and reusable Interface Components built
+            with plain HTML, CSS, and Vanilla JavaScript.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="foundations">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Foundations</span>
+          <h2>Design Tokens</h2>
+          <p>Color, spacing, and radius values are defined once as CSS Custom Properties in <code>css/tokens.css</code> and consumed consistently across every component.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="card">
+            <div class="card__media"><span class="placeholder-media" style="background-color: var(--color-neutral-900); color: var(--color-neutral-0);">Neutral 900</span></div>
+            <p class="card__title">Color</p>
+            <p class="card__text">An 11-step Neutral scale plus a single Accent color for interactive states.</p>
+          </div>
+          <div class="card">
+            <div class="card__media"><span class="placeholder-media">Space 1 – 9</span></div>
+            <p class="card__title">Spacing</p>
+            <p class="card__text">A consistent scale from 0.25rem to 6rem used for padding, gaps, and rhythm.</p>
+          </div>
+          <div class="card">
+            <div class="card__media"><span class="placeholder-media">Radius</span></div>
+            <p class="card__title">Radius</p>
+            <p class="card__text">Four radius steps, from subtle small controls to fully rounded pills.</p>
+          </div>
+          <div class="card">
+            <div class="card__media"><span class="placeholder-media">Shadow</span></div>
+            <p class="card__title">Elevation</p>
+            <p class="card__text">Three shadow levels used sparingly to indicate hierarchy and interactivity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="typography">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Typography</span>
+          <h2>Type Scale and Hierarchy</h2>
+          <p>A single system font stack with a defined scale keeps content hierarchy clear across every viewport.</p>
+        </div>
+
+        <h1>Heading Level 1</h1>
+        <h2>Heading Level 2</h2>
+        <h3>Heading Level 3</h3>
+        <h4>Heading Level 4</h4>
+        <p>
+          Body text uses a comfortable line height for extended reading. This paragraph demonstrates the base
+          typographic style applied to standard content, including <a href="#typography">inline links</a> and
+          <strong>emphasized text</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="components">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Components</span>
+          <h2>Buttons and Cards</h2>
+          <p>Interactive components share consistent spacing, radius, and focus behaviour for both mouse and keyboard use.</p>
+        </div>
+
+        <div style="display: flex; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-6);">
+          <button type="button" class="button button--primary">Primary Action</button>
+          <button type="button" class="button button--secondary">Secondary Action</button>
+          <button type="button" class="button button--primary" disabled>Disabled</button>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/placeholder.svg" alt="Neutral placeholder graphic representing a project thumbnail" />
+            </div>
+            <h3 class="card__title">Project Card</h3>
+            <p class="card__text">A reusable card pattern for portfolio items, services, or article previews.</p>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/placeholder.svg" alt="Neutral placeholder graphic representing a project thumbnail" />
+            </div>
+            <h3 class="card__title">Service Card</h3>
+            <p class="card__text">Consistent structure across cards keeps scanning fast and content predictable.</p>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/placeholder.svg" alt="Neutral placeholder graphic representing a project thumbnail" />
+            </div>
+            <h3 class="card__title">Article Card</h3>
+            <p class="card__text">Cards respond to available width through the shared grid utility classes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="forms">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Forms</span>
+          <h2>Accessible Form Pattern</h2>
+          <p>Labels, hints, and error messages are explicitly associated with their fields. This demo validates client-side only; no data is submitted or stored.</p>
+        </div>
+
+        <form data-demo-form novalidate style="max-width: 480px;">
+          <div class="form-field">
+            <label class="form-label" for="contact-name">Full Name</label>
+            <input class="form-input" type="text" id="contact-name" name="name" required aria-describedby="contact-name-error" />
+            <p class="form-error" id="contact-name-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-email">Email Address</label>
+            <input class="form-input" type="email" id="contact-email" name="email" required aria-describedby="contact-email-error contact-email-hint" />
+            <p class="form-hint" id="contact-email-hint">Used only for this local demonstration; no data is sent anywhere.</p>
+            <p class="form-error" id="contact-email-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-message">Message</label>
+            <textarea class="form-textarea" id="contact-message" name="message" rows="4" required aria-describedby="contact-message-error"></textarea>
+            <p class="form-error" id="contact-message-error" role="alert"></p>
+          </div>
+
+          <button type="submit" class="button button--primary">Submit</button>
+          <p data-form-status role="status" style="margin-top: var(--space-4); font-size: var(--font-size-sm); color: var(--color-text-secondary);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p style="margin: 0;">StudioDDC Web Design System — Maintained by <a href="https://didacsoria.com">Didac Soria</a></p>
+      <p style="margin: 0;"><a href="https://studioddc.com">studioddc.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
