@@ -1,0 +1,8 @@
+# Example URL list for Test-UrlStatus.ps1 and Test-CanonicalTags.ps1
+# One URL per line. Lines starting with # are ignored.
+# Replace these with the URLs relevant to the site being audited.
+
+https://example.com/
+https://example.com/about/
+https://example.com/blog/
+https://example.com/contact/
