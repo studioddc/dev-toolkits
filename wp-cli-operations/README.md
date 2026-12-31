@@ -79,7 +79,7 @@ before performing privileged actions.
 ## Project Structure
 
 ```
-wp-cli-operations-toolkit/
+wp-cli-operations/
   README.md
   LICENSE
   .gitignore

@@ -52,7 +52,7 @@ Then visit `http://localhost:8000`.
 ## Project Structure
 
 ```
-studioddc-web-design-system/
+web-design-system/
   index.html          Component showcase and living documentation
   css/
     tokens.css         Design Tokens (color, type, spacing, radius, shadow, motion)

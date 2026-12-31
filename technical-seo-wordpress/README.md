@@ -59,7 +59,7 @@ Replace all example URLs with the URLs relevant to the site under review.
 ## Project Structure
 
 ```
-technical-seo-wordpress-toolkit/
+technical-seo-wordpress/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
